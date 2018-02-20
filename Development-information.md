@@ -19,7 +19,7 @@ To get started making a contribution please do the following:
  - Fork the repository using the fork button
  - `git clone https://github.com/<YOUR-NAME>/AutoSploit.git -b dev-beta`
  - Edit the code to your liking
- - After editing `git branch <YOU-BRANCH-NAME> && git checkout <YOUR-BRANCH-NAME>`
+ - After editing `git branch <YOUR-BRANCH-NAME> && git checkout <YOUR-BRANCH-NAME>`
  - Add your commits and comment them
  - `git push --set-upstream origin <YOUR-BRANCH>`
  - Open a [pull request](https://github.com/NullArray/AutoSploit/pulls)
