@@ -25,8 +25,9 @@ To get started making a contribution please do the following:
  - Open a [pull request](https://github.com/NullArray/AutoSploit/pulls)
  - Wait for us to check it out
 
+---
 
-We of course have a code of conduct for development;
+We of course have a code of conduct for development and legal purposes. Anybody found violating the code of conduct will have all their pull requests ignored, and all their issues closed with a `wontfix` flag. Please be respectful to one another when you are developing;
 
 ># Contributor Covenant Code of Conduct
 >## Our Pledge
