@@ -2,6 +2,8 @@
 
 Autosploit is developed by a small team of security enthusiasts, with a passion for breaking things and learning how they work. We at the team enjoy long walks on the beach, breaking into random networks, and causing mass mania by the media. If for any reason you need to contact one of the team members, you can do so by emailing us at `autosploit-dev-team@protonmail.com`, we will ensure that your conversation is confidential and on a need to know basis, once you have sent them email please allow up to 48 hours for us to get into contact with you. You can also contact us on Twitter at `@Real__Vector` (autosploit dedicated twitter coming soon).
 
+_Note: If for any reason one of the team does not contact you within 48 hours, please create an issue and let us know you have emailed us. We apologize for any delays that may happen, but we, of course, are busy most of the time_
+
 # Contributing
 
 All contributions to Autosploit are not only welcomed, but highly appreciated, please keep in mind the following while making a pull request:
