@@ -1,3 +1,1 @@
-***
-> ##### When in doubt, AutoSploit it out
-***
+> ##### Graffiti the world, with exploits
