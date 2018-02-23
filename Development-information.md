@@ -1,6 +1,6 @@
 # Development of AutoSploit
 
-Autosploit is developed by a small team of security enthusiasts, with a passion for breaking things and learning how they work. We at the team enjoy long walks on the beach, breaking into random networks, and causing mass mania by the media. If for any reason you need to contact one of the team members, you can do so by emailing us at `autosploit-dev-team@protonmail.com`, we will ensure that your conversation is confidential and on a need to know basis, once you have sent them email please allow up to 48 hours for us to get into contact with you. You can also contact us on Twitter at `@Real__Vector` (autosploit dedicated twitter coming soon).
+Autosploit is developed by a small team of security enthusiasts, with a passion for breaking things and learning how they work. We at the team enjoy long walks on the beach, breaking into random networks, and causing mass mania by the media. If for any reason you need to contact one of the team members, you can do so by emailing us at `autosploit-dev-team@protonmail.com`, we will ensure that your conversation is confidential and on a need to know basis, once you have sent them email please allow up to 48 hours for us to get into contact with you. You can also contact us on Twitter at `@Real__Vector`.
 
 _Note: If for any reason one of the team does not contact you within 48 hours, please create an issue and let us know you have emailed us. We apologize for any delays that may happen, but we, of course, are busy most of the time_
 
@@ -14,7 +14,7 @@ All contributions to Autosploit are not only welcomed, but highly appreciated, p
  - If you have multiple pushes in one request, please squash them together (or we will before we merge)
  - All pull requests that are merged are provided under the same license as the program is, keep the following in mind;
 
-> By submitting code contributions to AutoSploit via Git pull request or other, checking them into the AutoSploit's source code repository, it is understood (unless you specify otherwise) that you are offering the AutoSploit copyright holders the unlimited, non-exclusive right to reuse, modify, and relicense the code. This is important because the inability to relicense code has caused devastating problems for other software projects (such as KDE and NASM). If you wish to specify special license conditions of your contributions, just say so when you send them.
+> By submitting code contributions to AutoSploit via Git pull request or other, checking them into the AutoSploit's source code repository, it is understood (unless you specify otherwise) that you are offering the AutoSploit copyright holders the unlimited, non-exclusive right to reuse, modify, and re-license the code. This is important because the inability to re-license code has caused devastating problems for other software projects (such as KDE and NASM). If you wish to specify special license conditions of your contributions, just say so when you send them.
 
 To get started making a contribution please do the following:
 
@@ -42,7 +42,6 @@ orientation.
 >## Our Standards
 >Examples of behavior that contributes to creating a positive environment
 include:
->* Using welcoming and inclusive language
 >* Being respectful of differing viewpoints and experiences
 >* Gracefully accepting constructive criticism
 >* Focusing on what is best for the community
