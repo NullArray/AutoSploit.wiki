@@ -35,6 +35,7 @@ While contributing you should keep our standards in mind:
 
  - All classes should be named in `UpperCamelCase`
  - Constants should all be done in `UPPERCASE`
+ - Functions should all be done in `lower_case` 
  - Global variables are frowned upon unless needed specifically
  - Do not use `from foo import *` instead import everything between parentheses IE;
 ```
