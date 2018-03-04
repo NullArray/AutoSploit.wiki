@@ -50,6 +50,7 @@ from foo import (
  - Try to keep your contribution down to under `300 LoC` (lines of code), if you need to do over 300, that's fine, just try to keep it under 300
  - Translations of the `README` are acceptable and very welcomed
  - Make sure you read the code and understand what works with everything, all contributions will be tested thoroughly and if there are any tracebacks in the tests, your contribution will be closed as `invalid`
+ - Comment your code! We have a lot of contributors and we want it to be easy for everyone to follow what's going on
 
 ---
 
