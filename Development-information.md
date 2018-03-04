@@ -47,6 +47,7 @@ from foo import (
 ```
  - If you like `OOP` feel free to implement it. But keep in mind, `simple is always better`
  - Try to keep your contribution down to under `300 LoC` (lines of code), if you need to do over 300, that's fine, just try to keep it under 300
+ - Translations of the `README` are acceptable and very welcomed
  - Make sure you read the code and understand what works with everything, all contributions will be tested thoroughly and if there are any tracebacks in the tests, your contribution will be closed as `invalid`
 
 ---
