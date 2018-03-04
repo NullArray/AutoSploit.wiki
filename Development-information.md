@@ -29,6 +29,25 @@ To get started making a contribution please do the following:
  - Open a [pull request](https://github.com/NullArray/AutoSploit/pulls)
  - Wait for us to check it out
 
+#### Contribution standards
+
+While contributing you should keep our standards in mind:
+
+ - All classes should be named in `UpperCamelCase`
+ - Constants should all be done in `UPPERCASE`
+ - Global variables are frowned upon unless needed specifically
+ - Do not use `from foo import *` instead import everything between parentheses IE;
+```
+from foo import (
+    1,
+    2,
+    ...
+)
+```
+ - If you like `OOP` feel free to implement it. But keep in mind, `simple is always better`
+ - Try to keep your contribution down to under `300 LoC` (lines of code), if you need to do over 300, that's fine, just try to keep it under 300
+ - Make sure you read the code and understand what works with everything, all contributions will be tested thoroughly and if there are any tracebacks in the tests, your contribution will be closed as `invalid`
+
 ---
 
 We of course have a code of conduct for development and legal purposes. Anybody found violating the code of conduct will have all their pull requests ignored, and all their issues closed with a `wontfix` flag. Please be respectful to one another when you are developing;
