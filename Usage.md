@@ -7,138 +7,79 @@ Autosploit has multiple usage options, you can pass flags via the terminal or yo
 Starting AutoSploit without any flags will drop you into the Autosploit terminal:
 
 ```
-sudo python autosploit.py
-#SploitaSaurusRex
-                                           O_  RAWR!!
-                                          /  > 
-                                        -  >  ^\
-                                      /   >  ^ /   
-                                    (O)  >  ^ /   / / /  
-       _____                        |            \\|//
-      /  __ \                      _/      /     / _/
-     /  /  | |                    /       /     / /
-   _/  |___/ /                   /      ------_/ / 
- ==_|  \____/                 _/       /  ______/
-     \   \                 __/           |\
-      |   \_          ____/              / \      _                    
-       \    \________/                  |\  \----/_V
-        \_                              / \_______ V
-          \__                /       \ /          V
-             \               \        \
-              \______         \_       \
-                     \__________\_      \ 
-                        /    /    \_    | 
-                       |   _/       \   |
-                      /  _/          \  |
-                     |  /            |  |
-                     \  \__          |   \__
-                     /\____=\       /\_____=\ v(2.0)
+sudo python autosploit.py 
+Password:
+                              _____     _       _____     _     _ _
+#--Author : Vector/NullArray |  _  |_ _| |_ ___|   __|___| |___|_| |_
+#--Twitter: @Real__Vector    |     | | |  _| . |__   | . | | . | |  _|
+#--Type   : Mass Exploiter   |__|__|___|_| |___|_____|  _|_|___|_|_|
+#--Version: 3.1.3                                      |_|
+##############################################
+    
 [+] welcome to autosploit, give us a little bit while we configure
-[+] checking for services
-[-] no arguments have been parsed, defaulting to terminal session. press 99 to quit and help to get help
-[+] checking if there are multiple exploit files
+[i] checking your running platform
+[i] checking for disabled services
+[i] checking if there are multiple exploit files
+[+] total of 3 exploit files discovered for use, select one:
+1. 'default_modules'
+2. 'ArnSRUz'
+3. 'default_fuzzers'
+root@autosploit# 1
 [+] attempting to load API keys
-[+] Shodan API token loaded from /home/baal/bin/python/autosploit/etc/tokens/shodan.key
-[+] Censys API token loaded from /home/baal/bin/python/autosploit/etc/tokens/censys.key
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
+[+] Shodan API token loaded from /Users/admin/bin/tools/autosploit/etc/tokens/shodan.key
+[+] Censys API token loaded from /Users/admin/bin/tools/autosploit/etc/tokens/censys.key
+[-] no arguments have been parsed at run time, dropping into terminal session. to get help type `help` to quit type `exit/quit` to get help on a specific command type `command help`
+root@autosploit# 
+```
+
+From here, you can run the `help` command to be provided a list of possible commands that are integrated into autosploit:
+
+```
+root@autosploit# help
+
+COMMAND:                SUMMARY:
+---------               --------
+view/show               Show the already gathered hosts
+mem[ory]/history        Display the command history
+exploit/run/attack      Run the exploits on the already gathered hosts
+search/api/gather       Search the API's for hosts
+exit/quit               Exit the terminal session
+single                  Load a single host into the file
+personal/custom         Load a custom host file
+tokens/reset            Reset API tokens if needed
+external                View loaded external commands
+ver[sion]               View the current version of the program
+clean/clear             Clean the hosts.txt file of duplicate IP addresses
+help/?                  Display this help
 
 root@autosploit# 
 ```
 
-From here you choose one of the following options:
+You can also pass `help <COM>` to see the help for a specific command:
 
 ```
-1. Usage And Legal         <- Display the usage and legal information
-2. Gather Hosts            <- Gather hosts to exploit
-3. Custom Hosts            <- Load a custom hosts file
-4. Add Single Host         <- Add a single host to the hosts.txt file
-5. View Gathered Hosts     <- View all your gathered hosts from the hosts.txt file
-6. Exploit Gathered Hosts  <- Start exploiting the already gathered hosts
-99. Quit                   <- Exit the terminal and the program
-```
+root@autosploit# help search
 
-You can also pass the `help` command to display a list of available helps:
+        Explanation:
+        -----------
+        Load a custom exploit file, this is useful to attack already gathered hosts
+        instead of trying to gather them again from the backup host files inside
+        of the `.autosploit_home` directory
 
-```
-root@autosploit# help help
-[-] unable to find help for provided command 'help'
-[+] available helps 'gather, exploit, custom, single, exit, usage, view'
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
+        Parameters:
+        -----------
+        :param file_path: the full path to the loadable hosts file
 
-root@autosploit# help custom
-[+] help found for provided argument:
-------------------------------
-
-        provided a custom host list that will be used for exploitation
-
-        option 3 must be provided
+        Examples:
+        ---------
+        custom/personal /some/path/to/myfile.txt
         
-------------------------------
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
-
-root@autosploit# help exploit
-[+] help found for provided argument:
-------------------------------
-
-        exploit already gathered hosts from the hosts.txt file
-
-        option 6 must be provided
-        
-------------------------------
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
-
+[!] must provide a list of API names after `search` keyword and query (IE search shodan,censys apache2)
 root@autosploit# 
 ```
 
-If a wrong option is input it will prompt back to the default menu:
+There are a few cool features that come complete with autosploit, including history backups, host backups, tab completion, and the ability to run external commands from inside the autosploit terminal.
 
-```
-root@autosploit# test
-[-] option must be integer not string
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
-
-root@autosploit# 0
-[-] invalid option provided
-1. Usage And Legal
-2. Gather Hosts
-3. Custom Hosts
-4. Add Single Host
-5. View Gathered Hosts
-6. Exploit Gathered Hosts
-99. Quit
-
-root@autosploit# 
-```
 
 # Command line arguments
 
